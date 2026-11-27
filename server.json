@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "me.callsfor/callsforme",
+  "title": "callsfor.me",
+  "description": "Your AI makes real phone calls for you: bookings, cancellations, refunds. US, Canada, Spain, Mexico.",
+  "version": "0.2.0",
+  "websiteUrl": "https://callsfor.me",
+  "icons": [{ "src": "https://callsfor.me/logo.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://callsfor.me/mcp" }]
+}
